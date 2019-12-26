@@ -19,6 +19,13 @@ El reparto de las pruebas unitarias se hizo acordando casos de prueba similares 
 
 Puede apreciarse que persona realizó que prueba en los issues que se han emitido y cerrado.
 
+# Organización del trabajo
+El equipo de trabajo se reúne para comprobar que métodos son más importantes de ser evaluados. Tras cerrar la lista de los métodos, el coordinador crea un issue por cada uno de los métodos. También debe crear una rama, a partir del código base, para que cada miembro del equipo pueda trabajar de forma independiente.
+
+Cada miembro debe hacer el estudio del test e implementarlo mediante junit. Cuando finaliza, el equipo se reúne para comprobar los resultados, y ya decidir si se actualiza el documento de estudio y los commits correspondientes.
+
+Cuando se afirman todos los cambios, cada miembro hace el commit en su rama y además debe cerrar los issues que tenga asignados. Finalmente, harán un pull-request sobre la rama master, que debe ser aprobado por el coordinador del equipo.
+
 # Resultados obtenidos
 ## Resultado de los test
 * Enlace al report de Surefire: http://softmobilep2.webcindario.com/before/surefire-report.html
