@@ -1,6 +1,8 @@
 # Disclaimer
 En esta entrada de la wiki se va a encontrar un resumen de como se ha realizado la parte de testing del código de repositorio y los resultados obtenidos. Para encontrar más información relativa a estas pruebas, como son cada una de las pruebas unitarias, descargue el siguiente documento: https://drive.google.com/file/d/1hpOUgYHIWwzz6GnzDzu8VD0tXhNkxcVP/view?usp=sharing
 
+Por otra parte, el informe completo generado por los plugins se encuentra en el siguiente sitio web: http://softmobilep2.webcindario.com/before/project-reports.html
+
 # Objetivo
 El objetivo que se pretende alcanzar es el de conseguir superar un 75% de cobertura tanto en las instrucciones analizadas como en el recorrido de las estructuras condicionales. Para poder analizar esta cobertura, se hace uso del plugin Jacoco.
 
@@ -18,8 +20,6 @@ El reparto de las pruebas unitarias se hizo acordando casos de prueba similares 
 Puede apreciarse que persona realizó que prueba en los issues que se han emitido y cerrado.
 
 # Resultados obtenidos
-* Los resultados obtenidos teniendo en cuenta únicamente el testing se encuentran en la siguiente página: http://softmobilep2.webcindario.com/before/project-reports.html
-
 ## Resultado de los test
 * Enlace al report de Surefire: http://softmobilep2.webcindario.com/before/surefire-report.html
 
