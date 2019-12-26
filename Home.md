@@ -7,3 +7,6 @@ Es por esto que la wiki consta de dos entradas:
 * La primera, relativa al testing o mantenimiento correctivo, en el que se explica el procedimiento seguido, asignación de tareas y resultados.
 * La segunda, relativa a la obtención de un informe completo del programa utilizando plugins como Pmd, Findbugs, Checkstyle, JXR y Javadoc, y cuyo objetivo reside en elaborar un plan parecido al plan de testing, llevarlo a cabo y comparar resultados.
 
+Para poder ver los resultados del plan de mantenimiento, hemos generado un sitio web con ambos informes:
+* Antes: http://softmobilep2.webcindario.com/before/
+* Después: 
