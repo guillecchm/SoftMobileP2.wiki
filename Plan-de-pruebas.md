@@ -18,4 +18,4 @@ El reparto de las pruebas unitarias se hizo acordando casos de prueba similares 
 Puede apreciarse que persona realizó que prueba en los issues que se han emitido y cerrado.
 
 # Resultados obtenidos
-
+![](https://ibb.co/n005B8d)
