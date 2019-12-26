@@ -18,4 +18,20 @@ El reparto de las pruebas unitarias se hizo acordando casos de prueba similares 
 Puede apreciarse que persona realizó que prueba en los issues que se han emitido y cerrado.
 
 # Resultados obtenidos
-![](https://ibb.co/n005B8d)
+* Los resultados obtenidos teniendo en cuenta únicamente el testing se encuentran en la siguiente página: http://softmobilep2.webcindario.com/before/project-reports.html
+
+## Resultado de los test
+* Enlace al report de Surefire: http://softmobilep2.webcindario.com/before/surefire-report.html
+
+No hemos encontrado ningún fallo en los test que hemos ejecutado. No obstante, hemos tenido diversos problemas en el código, ya sea porque un método era privado o porque no se encontraba debidamente modularizado, por lo que hemos tenido que invertir una cantidad considerable de tiempo en comprenderlo. Además, hemos encontrado que no se llevan a cabo las siguientes comprobaciones:
+* No se comprueba si el crédito con el que creas una tarjeta de crédito es nulo o negativo.
+* Hay zonas del código que se denominan "código muerto", es decir, que lo que hacen no sirve para nada. Con el siguiente informe se detectarán y se les pondrá solución.
+* El titular de la cuenta se almacena en una lista de Clientes, pero solo puede haber un único titular, por lo que no tiene sentido.
+
+
+## Cobertura
+* Enlace a Jacoco: http://softmobilep2.webcindario.com/before/jacoco/index.html
+
+Como puede apreciarse, se alcanza una cobertura de instrucción de un 85%, y la cobertura a nivel de condiciones es de un 92%. Todavía quedan zonas de código por testear, pero son minúsculas y hemos decidido no invertir más tiempo en generar más test y ganar más cobertura, puesto que el cociente coste/rendimiento es bajísimo y la probabilidad de encontrar errores también es baja, puesto que el grueso del programa con las funciones más importantes ya está testeado.
+
+
