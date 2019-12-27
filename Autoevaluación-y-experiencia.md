@@ -1,5 +1,10 @@
 `Guillermo Carmelo Chacón Millán`
 
+En mi opinión, esta parte de las prácticas resulta interesante para conocer la importancia de tener un código limpio, y lo importante que resulta la documentación para poder comprender el funcionamiento de un programa que no has hecho tú. Me encuentro también satisfecho con el trabajo de mis compañeros, ya que se ha demostrado que en situaciones de presión y con las fechas tan complicadas, se puede organizar el trabajo y sacarlo adelante.
+
+Por otra parte, en lo que respecta a la organización de la práctica y como se ha llevado a cabo en el laboratorio y teoría, me ha parecido que no está tan bien desarrollada como era la primera parte. Le hemos dedicado poco tiempo en la universidad (tampoco tenemos mucho más) por lo que o se debería haber organizado de otra manera o tendría que haber sido más corta.
+
+Si tuviera que ponerle una nota a esta segunda parte, le pondría un 7,5 u 8, ya que a pesar de que no estemos convencidos con el resultado final, estoy satisfecho con el trabajo que hemos hecho y con el trabajo en equipo.
 
 `Joel Bautista-Cerro Núñez`
 
