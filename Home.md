@@ -9,4 +9,4 @@ Es por esto que la wiki consta de dos entradas:
 
 Para poder ver los resultados del plan de mantenimiento, hemos generado un sitio web con ambos informes:
 * Antes: http://softmobilep2.webcindario.com/before/
-* Después: 
+* Después: http://softmobilep2.webcindario.com/after/
