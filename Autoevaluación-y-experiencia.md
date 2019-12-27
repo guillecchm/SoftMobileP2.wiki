@@ -15,7 +15,7 @@ Hemos tenido muchas dificultades en la parte de mantenimiento, porque los inform
 
 En general, creo que nuestra práctica se podría haber hecho mejor con más tiempo y fuera de estas fechas, por lo que creo que esta vez le daría sobre un 7. Nos hemos esforzado mucho, hemos intentado cuadrar nuestros horarios, pero el tiempo que hemos tenido ha sido... El que hemos tenido, vaya. No obstante, estoy muy contenta con el trabajo del equipo. 
 
-Creo que a pesar de todo, lo hemos hecho bien.
+Creo que a pesar de todo, lo hemos hecho bien. Mi enhorabuena para todos, y felices fiestas :).
 
 `Julio Alberto Burgos Roma`
 
