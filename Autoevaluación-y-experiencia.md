@@ -23,6 +23,7 @@ En general, creo que nuestra práctica se podría haber hecho mejor con más tie
 Creo que a pesar de todo, lo hemos hecho bien. Mi enhorabuena para todos, y felices fiestas :).
 
 `Julio Alberto Burgos Roma`
+
 Con respecto a la práctica creo que esta parte de testing y mantenimiento nos será muy útil en un futuro ya que me ha parecido una parte muy importante en la creación de software, aunque parece que no se le de tanta importancia como a otras partes.  
 A la hora de realizar la practica es mucho más intuitiva que la primera parte.
 Para la realización de la práctica hemos ido muy justos de tiempo, pero aun así el equipo ha hecho un gran trabajo, sobretodo una vez más nuestro coordinador que siempre está pendiente de todo, por lo que creo que la nota de la practica debería estar al rededor del 7,5.
