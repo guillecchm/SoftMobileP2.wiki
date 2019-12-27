@@ -63,6 +63,8 @@ Cada uno de los desarrolladores debe abordar un número de clases determinado. E
 * TarjetaBloqueadaException.java
 * MovimientoTarjetaCreditoDAO.java
 
+***
+
 ### Plan de mantenimiento
 El plan de mantenimiento puede dividirse en las siguientes fases:
 #### Creación de los issues
