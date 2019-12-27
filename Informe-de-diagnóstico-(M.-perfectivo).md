@@ -1,5 +1,5 @@
 # Disclaimer
-En esta entrada de la wiki se detalla el informe de diagnóstico que ha realizado el equipo de desarrollo tras la realización del primer informe generado por los plugins, en el que ya se ha realizado el testing. El informe previo a la ejecución del plan del mantenimiento perfectivo puede encontrarse en el siguiente enlace: https://drive.google.com/file/d/1INAOjCsc8Sgaw62E6Wh_If2cfY6G41n4/view?usp=sharing
+En esta entrada de la wiki se detalla el informe de mantenimiento perfectivo que ha realizado el equipo de desarrollo tras la realización del primer informe generado por los plugins, en el que ya se ha realizado el testing. El informe previo a la ejecución del plan del mantenimiento perfectivo puede encontrarse en el siguiente enlace: https://drive.google.com/file/d/1INAOjCsc8Sgaw62E6Wh_If2cfY6G41n4/view?usp=sharing
 
 # Informe de diagnóstico
 A pesar de que el mantenimiento correctivo forme parte del mantenimiento, no será tratado en esta sección. El plan de mantenimiento realizado por el equipo de trabajo se encuentra en la entrada "Informe mantenimiento correctivo" de esta wiki.
