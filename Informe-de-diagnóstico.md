@@ -82,4 +82,4 @@ El plan de cambio queda aprobado el día 26/12/2019 por el equipo de trabajo, ya
 La fecha de inicio de los cambios es el mismo que el día en el que se aprueba el plan, es decir, el día 26/12/2019. Todos los cambios deben de encontrarse implementados y aprobados por el coordinador el día 27/12/2019, ya que es cuando se debe de entregar el producto al cliente.
 
 ### Informe de resultados
-Los resultados reportados tras la ejecución de este plan se encuentra en la entrada Informe ejecución del mantenimiento de esta wiki.
+Los resultados reportados tras la ejecución de este plan se encuentra en la entrada "Comparativa de los informes" de esta wiki.
