@@ -20,3 +20,8 @@ Creo que a pesar de todo, lo hemos hecho bien. Mi enhorabuena para todos, y feli
 `Julio Alberto Burgos Roma`
 
 `Antonio Felipe Rojo`
+
+Creo que esta parte de las prácticas resulta muy interesante, sobretodo la de testing. En mi opinión pienso que no se da mucho tiempo para la elaboración de la practica, y más aún, como mencionan otros compañeros, en estas fechas en las que resulta mas complicado realizar el trabajo.
+Aún con todo eso, creo que tanto yo como mis compañeros hemos comprendido su uso y utilidad, tanto del testing como del mantenimiento.
+
+En general, y dado el poco tiempo del que se disponía, creo que hemos realizado un buen trabajo y si tuviera que evaluar nuestra practica la nota sería sobre un 7.
