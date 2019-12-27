@@ -3,7 +3,7 @@ En esta entrada de la wiki se resume la comparativa de los informes generados a 
 
 También se concluirá si todos estos cambios resultan en una release del proyecto.
 
-El documento que contiene la comparación detallada se encuentra en el siguiente enlace: https://drive.google.com/file/d/1AwblgeVnPooRdh7bY2fW4RMZu1tVRohc/view?usp=sharing
+El documento que contiene la comparación detallada se encuentra en el siguiente enlace: https://drive.google.com/file/d/1dSrvV4OgxbwRU866R6rjMPClxBj9Cixn/view?usp=sharing
 
 Los informes generados por los plugins son los siguientes:
 * Antes: http://softmobilep2.webcindario.com/before/project-reports.html
