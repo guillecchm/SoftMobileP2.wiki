@@ -15,7 +15,39 @@ Por otro lado, también se busca encontrar errores, por lo que se hará uso del 
 * Con objetivo de realizar una implementación eficiente, si un procedimiento llama a otro procedimiento dentro de él y este subprocedimiento es evaluado, no se evaluará dentro de este puesto que sería repetitivo.
 
 # Reparto de las pruebas
-El reparto de las pruebas unitarias se hizo acordando casos de prueba similares (por ejemplo, si un tester realiza la compra por internet de la tarjeta de débito, también haría el de la tarjeta de crédito) con el objetivo de ahorrar tiempo. Tras la realización de los ejercicios y los test, el equipo acepta o modifica el trabajo. Finalmente, cada uno cuenta con una rama en el repositorio denominada pruebas_(name), donde subirán el proyecto con su clase de pruebas particular.
+El reparto de las pruebas unitarias se hizo acordando casos de prueba similares (por ejemplo, si un tester realiza la compra por internet de la tarjeta de débito, también haría el de la tarjeta de crédito) con el objetivo de ahorrar tiempo. 
+
+El reparto de los procedimientos que se tienen que evaluar son los siguientes.
+
+`Guillermo Carmelo Chacón Millán`
+* comprobar - Tarjeta
+* confirmarCompraPorInternet - Tarjeta
+* load - Cuenta
+* emitirTarjetaCredito - Cuenta
+* emitirTarjetaDebito - Cuenta
+
+`Joel Bautista-Cerro Núñez`
+* transferir - Cuenta
+* comprarPorInternet - TarjetaCredito
+* comprarPorInternet - TarjetaDebito
+
+`Lucía Calzado Piedrabuena`
+* insert - Cuenta
+* sacarDinero - TarjetaDebito
+* sacarDinero - TarjetaCredito
+
+`Antonio Felipe Rojo`
+* ingresar - Cuenta
+* comprar - TarjetaDebito
+* comprar - TarjetaCredito
+
+`Julio Alberto Burgos Roma`
+* retirar - Cuenta
+* cambiarPin - TarjetaDebito
+* cambiarPin - TarjetaCredito
+
+
+Tras la realización de los ejercicios y los test, el equipo acepta o modifica el trabajo. Finalmente, cada uno cuenta con una rama en el repositorio denominada pruebas_(name), donde subirán el proyecto con su clase de pruebas particular.
 
 Puede apreciarse que persona realizó que prueba en los issues que se han emitido y cerrado.
 
