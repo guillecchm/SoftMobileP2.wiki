@@ -10,8 +10,11 @@ Por otro lado en cuanto a la experiencia de la practica, creo que lo aprendido c
 `Lucía Calzado Piedrabuena`
 
 Personalmente, pienso que toda la planificación de las fechas de esta práctica se podría haber hecho mejor. Como comenta mi compañero Joel, hemos ido bastante a contrarreloj, y eso ha repercutido bastante en la nota que le estamos dando. Nos hubiera gustado tener un poco más de tiempo y fuera de fechas navideñas, para poder desarrollar bien las dos partes de la práctica.
+
 Hemos tenido muchas dificultades en la parte de mantenimiento, porque los informes sacaban cosas que nosotros no podíamos cambiar (o a lo mejor, directamente se escapaban de nuestro entendimiento), o algunas que habíamos cambiado y seguían apareciendo. El testing ha sido interesante, aunque a lo mejor para algunos de nosotros, un poco caótico. Es cierto que, al testear un código que no es el tuyo, hay que pararse a entenderlo primero, pero no disponíamos del tiempo necesario para hacerlo.
+
 En general, creo que nuestra práctica se podría haber hecho mejor con más tiempo y fuera de estas fechas, por lo que creo que esta vez le daría sobre un 7. Nos hemos esforzado mucho, hemos intentado cuadrar nuestros horarios, pero el tiempo que hemos tenido ha sido... El que hemos tenido, vaya. No obstante, estoy muy contenta con el trabajo del equipo. 
+
 Creo que a pesar de todo, lo hemos hecho bien.
 
 `Julio Alberto Burgos Roma`
